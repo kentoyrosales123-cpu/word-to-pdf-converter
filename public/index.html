@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Word to PDF Converter Online</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">DocuPDF</div>
+      <nav>
+        <a href="#tools">Tools</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="converter-card">
+        <h1>Convert Word to PDF</h1>
+        <p>Upload your DOC or DOCX file and convert it to PDF instantly.</p>
+
+        <div class="ad-box">Google AdSense Banner Here</div>
+
+        <form id="uploadForm">
+          <label class="upload-area" for="fileInput">
+            <span class="upload-icon">📄</span>
+            <strong>Choose Word File</strong>
+            <small>DOC or DOCX only. Max 10MB for free users.</small>
+          </label>
+
+          <input type="file" id="fileInput" accept=".doc,.docx" hidden />
+
+          <button type="submit" class="convert-btn">Convert to PDF</button>
+        </form>
+
+        <div id="progressBox" class="progress-box hidden">
+          <p>Converting your file...</p>
+          <div class="progress">
+            <div class="progress-bar"></div>
+          </div>
+        </div>
+
+        <div id="resultBox" class="result-box hidden">
+          <h2>✅ File Converted Successfully</h2>
+
+          <div class="ad-box large">AdSense Ad Before Download</div>
+
+          <p>
+            Your download will be ready in <span id="timer">5</span> seconds.
+          </p>
+
+          <a id="downloadLink" class="download-btn disabled" href="#" download>
+            Download PDF
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 DocuPDF. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
