@@ -92,7 +92,9 @@ app.post("/api/convert", upload.single("file"), async (req, res) => {
 
     const inputPath = req.file.path;
 
-    const command = `"C:\\Program Files\\LibreOffice\\program\\soffice.exe" --headless --convert-to pdf --outdir "${convertedDir}" "${inputPath}"`;
+    const sofficePath = process.env.SOFFICE_PATH || "libreoffice";
+
+    const command = `${sofficePath} --headless --convert-to pdf --outdir "${convertedDir}" "${inputPath}"`;
     exec(command, (error, stdout, stderr) => {
       if (error) {
         console.error("Conversion error:", error);
